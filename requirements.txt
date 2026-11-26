@@ -1,0 +1,10 @@
+# Tzr布吉岛3.2 —— 运行期第三方依赖
+# 界面与输入：tkinter（Python 自带）、ctypes（标准库）
+pillow>=9.0            # PIL.Image / ImageTk / ImageGrab：圆角卡片、状态面板、截图
+pynput>=1.7            # 鼠标侧键监听
+numpy>=1.24            # 瞄准辅助 / 槽位识别的像素运算
+mss>=9.0               # 屏幕截图（aim_detector、slot_detect）
+opencv-python-headless>=4.8   # 模板匹配（aim_detector 的“模板匹配”模式）
+
+# 打包（可选）
+pyinstaller>=6.0
